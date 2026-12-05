@@ -7,8 +7,11 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "dump": "node dump_schema.ts",
+<<<<<<< HEAD
     "era-init": "node era_init.mts",
     "test:era-init": "node --test era_init.test.mts",
+=======
+>>>>>>> 1b7b314c0c8f51c5bc72d52b2e50e584f5af1588
     "sync": "node tavern_sync.mjs"
   },
   "browserslist": [
